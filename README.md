@@ -1,4 +1,7 @@
-# Open City Paris
+# Open City : données de Paris
 
-Jeu en monde ouvert sur la vraie carte de Paris (Godot 4).
-Carte © OpenStreetMap contributors (ODbL). Textures CC0 (ambientCG, Poly Haven).
+Paquets de données téléchargés par le jeu Open City à son premier lancement (tuiles 3D de Paris construites
+d'après OpenStreetMap, © les contributeurs d'OpenStreetMap, licence ODbL).
+
+- `pack/paris_<version>_<n>.pck` : paquets Godot 4.5 (~40 Mo chacun), montés avec `ProjectSettings.load_resource_pack`.
+- La liste, la taille et l'empreinte sha256 de chaque paquet sont dans le fichier `data/pack_manifest.json` du jeu.
